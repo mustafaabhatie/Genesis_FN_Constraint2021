@@ -13,6 +13,7 @@ python download_data.py     # official splits: 6,420 / 2,140 / 2,140
 python genesis_fn.py        # both baselines, 3 GA seeds, McNemar tests
 python ablation.py          # feature-block ablation, a few minutes
 python extra_tests.py       # random search, RBF kernel and prediction time (long; QUICK=1 for a short check)
+python make_figures.py      # Figures 2 and 3 from the CSV files in results/ (needs matplotlib)
 ```
 
 `genesis_fn.py` needs no GPU. The complete Kaggle notebook (`genesis_fn_kaggle.ipynb`), including a short check run, took about 87 minutes on 4 CPU cores.

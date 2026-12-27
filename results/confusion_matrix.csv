@@ -1,0 +1,3 @@
+true_label,predicted_real,predicted_fake
+real,1082,38
+fake,39,981
